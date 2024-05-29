@@ -31,7 +31,7 @@ This library can be useful in contexts such as:
 
 The `PolicyEvaluator` class in the `odrl-manager` library provides the following evaluation functions:
 
-1. **getPerformableActions(target)**: Returns a list of permitted (performable) actions on a given target. It takes the target URL as a parameter and returns an array of strings representing the permitted actions.
+1. **[getPerformableActions(target)](https://github.com/Prometheus-X-association/odrl-manager/wiki/Policy-Evaluator-‐‐-getPerformableActions--method)**: Returns a list of permitted (performable) actions on a given target. It takes the target URL as a parameter and returns an array of strings representing the permitted actions.
 
 2. **listLeftOperandsFor(target)**: Retrieves the list of leftOperands associated with the specified target. It takes the target URL as a parameter and returns an array of strings representing the leftOperands.
 
