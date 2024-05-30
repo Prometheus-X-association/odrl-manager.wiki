@@ -7,7 +7,7 @@ The `isActionPerformable` method evaluates if a specific action can be performed
 ## Parameters
 
 - `actionType` (ActionType): A string representing the type of action to be evaluated (e.g., 'read', 'write', 'use').
-- `target` (string): A string representing the unique identifier of the target on which the action is to be performed.
+- `target` (string): A string representing the unique identifier (`uid`) of the target on which the action is to be performed.
 - `defaultResult` (boolean) (optional): A boolean value specifying the default result to return if no corresponding target is found in the policies. The default value is `false`.
 
 ## Return Value
