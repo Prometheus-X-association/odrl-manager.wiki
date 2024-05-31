@@ -66,4 +66,6 @@ it(`Should evaluate if the agreement is fulfilled for a specific assignee`, asyn
 
 In this example, we first load a policy into the evaluator. Then, we call the `evalAgreementForAssignee` method with the unique identifier (`uid`) of the party whose agreement fulfillment we want to evaluate. The method returns a boolean indicating if the agreement (set of duties) is fulfilled or not by the specified party.
 
+[See more about this example](https://github.com/Prometheus-X-association/odrl-manager/blob/develop/src/tests/obligations.test.ts)
+
 You can use this result to take appropriate actions based on whether the agreement is fulfilled or not, such as granting or revoking access to certain resources, or enforcing consequences or remedies defined in the policies.
