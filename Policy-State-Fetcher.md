@@ -1,4 +1,4 @@
-### PolicyStateFetcher (This part is in a work in progress state)
+### PolicyStateFetcher (This functionality and part of the wiki are in a work in progress state)
 
 The `PolicyStateFetcher` is an abstract class derived from `PolicyFetcher`. It is designed to manage the state of actions related to duties in a policy. Unlike the `PolicyDataFetcher` which retrieves policy-specific data, the `PolicyStateFetcher` focuses on retrieving and updating the state of actions.
 
