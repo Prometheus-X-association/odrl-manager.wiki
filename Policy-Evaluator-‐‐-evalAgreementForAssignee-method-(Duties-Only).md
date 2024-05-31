@@ -57,9 +57,9 @@ it(`Should evaluate if the agreement is fulfilled for a specific assignee`, asyn
   const policy = instanciator.genPolicyFrom(json);
   if (policy) {
     evaluator.setPolicy(policy, fetcher);
-    const agreementFulfilled = await evaluator.evalAgreementForAssignee('assignee-123');
+    const agreementFulfilled = await evaluator.evalAgreementForAssignee('assignee-1');
     console.log('Agreement fulfilled for "assignee-1":', agreementFulfilled);
-    // Prints true if the agreement (set of duties) is fulfilled by the party with uid 'assignee-123', false otherwise
+    // Prints true if the agreement (set of duties) is fulfilled by the party with uid 'assignee-1', false otherwise
   }
 });
 ```
