@@ -61,27 +61,27 @@ The `PolicyEvaluator` class in the `odrl-manager` library provides the following
 
 The following test cases are included to ensure the proper functioning of the `odrl-manager` library:
 
-1. **Validate a policy after parsing it**: Checks if a policy can be successfully validated after being parsed from a JSON representation.
+3.a **Validate a policy after parsing it**: Checks if a policy can be successfully validated after being parsed from a JSON representation.
 
-2. **Validate policy constraints and confirm performability of "read" action**: Verifies that policy constraints are correctly evaluated, and the "read" action can be performed on a specified target using a customized data fetcher.
+3.b **Validate policy constraints and confirm performability of "read" action**: Verifies that policy constraints are correctly evaluated, and the "read" action can be performed on a specified target using a customized data fetcher.
 
-3. **Retrieve performable actions on a specific target**: Ensures that the library can retrieve the list of performable actions on a given target.
+3.c **Retrieve performable actions on a specific target**: Ensures that the library can retrieve the list of performable actions on a given target.
 
-4. **Retrieve leftOperands associated with a specific target**: Validates that the library can retrieve the list of leftOperands associated with a specific target.
+3.d **Retrieve leftOperands associated with a specific target**: Validates that the library can retrieve the list of leftOperands associated with a specific target.
 
-5. **Confirm the exploitability of resources listed in a policy set**: Checks if the library can correctly evaluate the exploitability of resources listed in a set of policies.
+3.e **Confirm the exploitability of resources listed in a policy set**: Checks if the library can correctly evaluate the exploitability of resources listed in a set of policies.
 
-6. **Evaluate complementary policies**: Verifies that the library can handle and evaluate multiple complementary policies correctly.
+3.f **Evaluate complementary policies**: Verifies that the library can handle and evaluate multiple complementary policies correctly.
 
-7. **Confirm resource readability if the request occurs 1 second post-creation**: Ensures that the library can correctly evaluate the readability of a resource based on the request timing relative to its creation date.
+3.g **Confirm resource readability if the request occurs 1 second post-creation**: Ensures that the library can correctly evaluate the readability of a resource based on the request timing relative to its creation date.
 
-8. **Retrieve assigned RuleDuties for specified assignee**: Confirms that the library can correctly retrieve the list of duties assigned to a specific assignee, ensuring that obligations are appropriately handled and linked to the correct entity.
+3.h **Retrieve assigned RuleDuties for specified assignee**: Confirms that the library can correctly retrieve the list of duties assigned to a specific assignee, ensuring that obligations are appropriately handled and linked to the correct entity.
 
-9. **Verify assignee's fulfillment of obligations**: Ensures that the library can evaluate whether the obligations assigned to a specific assignee have been fulfilled, validating the completion of required actions.
+3.i **Verify assignee's fulfillment of obligations**: Ensures that the library can evaluate whether the obligations assigned to a specific assignee have been fulfilled, validating the completion of required actions.
 
-10. **Validate policy and confirm performability of "play" action on the specified target**: Verifies that the library can validate a policy and confirm that the "play" action is performable on a specified target, considering any duties that must be fulfilled before the action is allowed.
+3.j **Validate policy and confirm performability of "play" action on the specified target**: Verifies that the library can validate a policy and confirm that the "play" action is performable on a specified target, considering any duties that must be fulfilled before the action is allowed.
 
-11. **Validate a policy 'Agreement'**: Ensures that the library can validate an agreement policy, evaluating the fulfillment of obligations and consequences defined within the policy to determine if the agreement terms are met.
+3.k **Validate a policy 'Agreement'**: Ensures that the library can validate an agreement policy, evaluating the fulfillment of obligations and consequences defined within the policy to determine if the agreement terms are met.
 
 
 These test cases cover different aspects of policy validation, authorization evaluation, and context handling, ensuring the reliability of the `odrl-manager` library.
