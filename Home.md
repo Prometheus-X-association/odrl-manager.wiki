@@ -31,31 +31,31 @@ This library can be useful in contexts such as:
 
 The `PolicyEvaluator` class in the `odrl-manager` library provides the following evaluation functions:
 
-1. **[getPerformableActions(target)](https://github.com/Prometheus-X-association/odrl-manager/wiki/)**: Returns a list of permitted (performable) actions on a given target. It takes the target URL as a parameter and returns an array of strings representing the permitted actions.
+1.a **[getPerformableActions(target)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-getPerformableActions--method)**: Returns a list of permitted (performable) actions on a given target. It takes the target URL as a parameter and returns an array of strings representing the permitted actions.
 
-2. **listLeftOperandsFor(target)**: Retrieves the list of leftOperands associated with the specified target. It takes the target URL as a parameter and returns an array of strings representing the leftOperands.
+1.b **[listLeftOperandsFor(target)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-listLeftOperandsFor--method)**: Retrieves the list of leftOperands associated with the specified target. It takes the target URL as a parameter and returns an array of strings representing the leftOperands.
 
-3. **isActionPerformable(actionType, target, defaultResult = false)**: Checks if a specific action can be performed on a given target. It takes the action type (`ActionType`), the target URL, and an optional default result (boolean) to return if no corresponding target is found. It returns a boolean indicating whether the action is permitted or not.
+1.c **[isActionPerformable(actionType, target, defaultResult = false)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-isActionPerformable-method)**: Checks if a specific action can be performed on a given target. It takes the action type (`ActionType`), the target URL, and an optional default result (boolean) to return if no corresponding target is found. It returns a boolean indicating whether the action is permitted or not.
 
-4. **evalResourcePerformabilities(json, defaultResult = false)**: Evaluates whether the listed resources within a set of policies are exploitable (accessible). It takes a JSON representation of the policies to be evaluated and an optional default result (boolean) to return if no resources are found. It returns a boolean indicating whether the resources are exploitable or not.
+1.d **[evalResourcePerformabilities(json, defaultResult = false)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-evalResourcePerformabilities-method)**: Evaluates whether the listed resources within a set of policies are exploitable (accessible). It takes a JSON representation of the policies to be evaluated and an optional default result (boolean) to return if no resources are found. It returns a boolean indicating whether the resources are exploitable or not.
 
-5. **getDuties()**: Retrieves all the duties defined in the policies.
+1.e **[getDuties()](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-getDuties-method)**: Retrieves all the duties defined in the policies.
 
-6. **getAssignedDuties(assignee)**: Retrieves the duties assigned to a specific assignee.
+1.f **[getAssignedDuties(assignee)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-getAssignedDuties-method)**: Retrieves the duties assigned to a specific assignee.
 
-7. **getEmittedDuties(assigner)**: Retrieves the duties emitted by a specific assigner.
+1.g **[getEmittedDuties(assigner)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-getEmittedDuties-method)**: Retrieves the duties emitted by a specific assigner.
 
-8. **fulfillDuties(assignee, defaultResult = false)**: Evaluates whether the duties related to an assignee are fulfilled. It takes the assignee value and an optional default result (boolean) to return if no duties are found. It returns a boolean indicating whether the duties are fulfilled or not.
+1.h **[fulfillDuties(assignee, defaultResult = false)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-fulfillDuties-method)**: Evaluates whether the duties related to an assignee are fulfilled. It takes the assignee value and an optional default result (boolean) to return if no duties are found. It returns a boolean indicating whether the duties are fulfilled or not.
 
-9. **evalAgreementForAssignee(assignee, defaultResult = false)**: Evaluates whether the agreement is fulfilled by the assignee. It takes an optional assignee value and an optional default result (boolean) to return if no duties are found. It returns a boolean indicating whether the agreement is fulfilled or not.
+1.i **[evalAgreementForAssignee(assignee, defaultResult = false)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-evalAgreementForAssignee-method-(Duties-Only))**: Evaluates whether the agreement is fulfilled by the assignee. It takes an optional assignee value and an optional default result (boolean) to return if no duties are found. It returns a boolean indicating whether the agreement is fulfilled or not.
 
-10. **cleanPolicies()**: Resets the list of policies managed by the evaluator.
+1.j **[cleanPolicies()](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-Policy-Management-Methods)**: Resets the list of policies managed by the evaluator.
 
-11. **addPolicy(policy, fetcher?)**: Adds a policy to the list of policies managed by the evaluator. It takes an optional `PolicyDataFetcher` instance to associate with the policy.
+1.k **[addPolicy(policy, fetcher?)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-Policy-Management-Methods)**: Adds a policy to the list of policies managed by the evaluator. It takes an optional `PolicyDataFetcher` instance to associate with the policy.
 
-12. **setPolicy(policy, fetcher?)**: Replaces the list of policies managed by the evaluator with a single given policy. It takes an optional `PolicyDataFetcher` instance to associate with the policy.
+1.l **[setPolicy(policy, fetcher?)](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-Policy-Management-Methods)**: Replaces the list of policies managed by the evaluator with a single given policy. It takes an optional `PolicyDataFetcher` instance to associate with the policy.
 
-13. **logPolicies()**: Logs the details of the policies currently managed by the evaluator to the console.
+1.m **[logPolicies()](https://github.com/Prometheus-X-association/odrl-manager/wiki/1.-Policy-Evaluator-%E2%80%90%E2%80%90-Policy-Management-Methods)**: Logs the details of the policies currently managed by the evaluator to the console.
 
 ## Test Cases
 
